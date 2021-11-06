@@ -9,4 +9,4 @@ Adding an item to an existing registry is possible in **two** different ways. Th
 If a certain registry exists but the corresponding interface can't be found, the interface might have the `Infuller` prefix.
 
 ## Prefixes
-The `IPrefix` interface provides a way to specify if a prefix is Very Bad, Bad, Neutral, Good or Very Good. This is called an alignment. These alignments correspond to the prefix tiers on the [wiki page](https://terraria.fandom.com/wiki/Modifiers#Complete_list). You can register prefixes by adding `IPrefix` to a `ModPrefix` class or by calling `Prefixes.Register(int type, PrefixAlignment alignment)` in PostSetupContent.
+The `IPrefix` interface provides a way to specify if a prefix is Very Bad, Bad, Neutral, Good or Very Good. This is called an alignment. These alignments correspond to the prefix tiers on the [wiki page](https://terraria.fandom.com/wiki/Modifiers#Complete_list). You can register prefixes by adding `IPrefix` to a `ModPrefix` class or by calling `Prefixes.Register(int type, PrefixAlignment alignment)` in `PostSetupContent`.
